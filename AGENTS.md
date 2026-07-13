@@ -10,8 +10,8 @@ Dokumen ini menjelaskan arsitektur, konvensi, dan keputusan penting proyek Siste
 │   │   ├── __root.tsx         # Layout utama HTML (Bahasa Indonesia/id, judul aplikasi)
 │   │   ├── index.tsx          # Menu navigasi / Dashboard pelaporan
 │   │   ├── deviasi-proses.tsx # Form Laporan Deviasi Proses
-│   │   ├── deviasi-inline.tsx # Form Laporan Deviasi Filling & Tunnel (Interaktif dengan mode tab)
-│   │   └── sortir.tsx         # Form Laporan Sortir Pouch Issue (Dinamis berdasarkan Tunnel E/F)
+│   │   ├── deviasi-inline.tsx # Form Laporan Deviasi Filling (Interaktif dengan mode tab)
+│   │   └── sortir.tsx         # Form Laporan Sortir UHT Milk 
 │   ├── router.tsx             # Pengaturan TanStack Router
 │   └── styles.css             # Tailwind CSS global import dan styling dasar
 ├── README.md                  # Dokumentasi umum untuk pengembang manusia
